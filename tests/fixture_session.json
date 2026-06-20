@@ -1,0 +1,22 @@
+{
+  "_comment": "Synthetic ptdump_json output used by the test suite. It is NOT a real Pro Tools session - it is hand-written in the exact JSON schema that src/ptdump_json emits, so the Python converter can be exercised end to end without shipping anyone's .ptx. It deliberately covers: a sample-based track, a ticks-timebase track (startpos > 2^31, must be reconstructed via ZERO_TICKS), and a negative-length region edge case. Expected results are asserted in tests/test_convert.py.",
+  "version": 12,
+  "sessionrate": 48000,
+  "path": "/synthetic/Test Session/Test Session.ptx",
+  "audiofiles": [
+    {"index": 0, "filename": "Kick.wav", "posabsolute": 0, "length": 480000},
+    {"index": 1, "filename": "Lead Vocal.wav", "posabsolute": 0, "length": 1440000}
+  ],
+  "regions": [
+    {"index": 0, "name": "Kick-01", "startpos": 0, "sampleoffset": 0, "length": 24000, "wav_index": 0, "wav_filename": "Kick.wav"},
+    {"index": 1, "name": "Lead Vocal-01", "startpos": 0, "sampleoffset": 0, "length": 96000, "wav_index": 1, "wav_filename": "Lead Vocal.wav"}
+  ],
+  "tracks": [
+    {"track_index": 0, "track_name": "Kick", "playlist": 0, "region_index": 0, "region_name": "Kick-01", "startpos": 96000, "sampleoffset": 0, "length": 24000, "wav_index": 0, "wav_filename": "Kick.wav"},
+    {"track_index": 0, "track_name": "Kick", "playlist": 0, "region_index": 0, "region_name": "Kick-02", "startpos": 144000, "sampleoffset": 0, "length": 24000, "wav_index": 0, "wav_filename": "Kick.wav"},
+    {"track_index": 1, "track_name": "Lead Vocal (ticks)", "playlist": 0, "region_index": 1, "region_name": "Lead Vocal-01", "startpos": 3571427328, "sampleoffset": 0, "length": 96000, "wav_index": 1, "wav_filename": "Lead Vocal.wav"},
+    {"track_index": 2, "track_name": "Edge Cases", "playlist": 0, "region_index": 0, "region_name": "neg-length", "startpos": 240000, "sampleoffset": -10, "length": -1, "wav_index": 0, "wav_filename": "Kick.wav"}
+  ],
+  "midiregions": [],
+  "miditracks": []
+}

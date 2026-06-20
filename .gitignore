@@ -1,0 +1,17 @@
+# build artifacts
+src/ptdump_json
+src/*.dSYM/
+*.o
+
+# generated output
+*.dawproject
+
+# Pro Tools sessions are never committed (privacy); bring your own locally
+*.ptx
+*.ptf
+*.pts
+
+# python / OS noise
+__pycache__/
+*.pyc
+.DS_Store
