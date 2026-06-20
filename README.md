@@ -1,3 +1,4 @@
+![CI](https://github.com/raggedrec/PTX2DAW.project/actions/workflows/ci.yml/badge.svg)
 # pt2dawproject — Pro Tools session → DAWproject converter
 
 Reads an Avid Pro Tools session (`.ptx`) and exports it to
